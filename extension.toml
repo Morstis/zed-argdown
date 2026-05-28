@@ -8,7 +8,7 @@ repository = "https://github.com/christianvoigt/zed-argdown"
 
 [grammars.argdown]
 repository = "file:///home/mors/workspace/test/zed-argdown/tree-sitter-argdown"
-rev = "4bd0b46e00b45e3d64df2b6f3cbf30295d076573"
+rev = "495412e6ce73b93369c57857b07d05f3d0c1230f"
 
 [language_servers.argdown-language-server]
 name = "Argdown Language Server"
