@@ -1,0 +1,21 @@
+{
+  "name": "zed-argdown",
+  "version": "1.0.0",
+  "description": "[Argdown](https://argdown.org) language support for the [Zed](https://zed.dev) editor.",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "directories": {
+    "example": "examples"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@argdown/language-server": "^2.0.1"
+  },
+  "devDependencies": {
+    "tree-sitter-cli": "^0.26.9"
+  }
+}
