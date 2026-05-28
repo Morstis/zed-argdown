@@ -6,6 +6,10 @@ schema_version = 1
 authors = ["Argdown <argdown@christianvoigt.de>"]
 repository = "https://github.com/christianvoigt/zed-argdown"
 
+[grammars.argdown]
+repository = "file:///home/mors/workspace/test/zed-argdown/tree-sitter-argdown"
+rev = "4bd0b46e00b45e3d64df2b6f3cbf30295d076573"
+
 [language_servers.argdown-language-server]
 name = "Argdown Language Server"
 language = "Argdown"
