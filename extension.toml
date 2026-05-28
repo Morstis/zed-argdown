@@ -1,0 +1,15 @@
+id = "argdown"
+name = "Argdown"
+description = "Argdown language support for Zed, including the official Argdown language server."
+version = "0.1.0"
+schema_version = 1
+authors = ["Argdown <argdown@christianvoigt.de>"]
+repository = "https://github.com/christianvoigt/zed-argdown"
+
+[grammars.argdown]
+repository = "https://github.com/tree-sitter-grammars/tree-sitter-markdown"
+rev = "c3570720f7f7bbad22fe96603f106276618e0cf5"
+
+[language_servers.argdown-language-server]
+name = "Argdown Language Server"
+language = "Argdown"

@@ -1,0 +1,5 @@
+name = "Argdown"
+grammar = "argdown"
+path_suffixes = ["ad", "adown", "argdown", "argdn"]
+line_comments = ["// "]
+tab_size = 2
